@@ -1,0 +1,16 @@
+{
+  "name": "elastic-php-demo/project",
+  "description": "Demo project: PHP + MySQL + Elasticsearch",
+  "type": "project",
+  "require": {
+    "php": ">=7.4",
+    "elasticsearch/elasticsearch": "^7.17"
+  },
+  "autoload": {
+    "psr-4": {
+      "App\\": "src/"
+    }
+  },
+  "minimum-stability": "stable",
+  "prefer-stable": true
+}
